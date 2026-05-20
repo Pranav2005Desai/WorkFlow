@@ -1,0 +1,2 @@
+$dumpfile("sim/<name>.vcd");
+$dumpvars(0, <tb_module_name>);
